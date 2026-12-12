@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Cairo', 'Tajawal', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+    html {
+        direction: rtl;
+        font-family: 'Cairo', 'Tajawal', ui-sans-serif, system-ui, sans-serif;
+    }
+
+    body {
+        background-color: #f4f7fa;
+        color: #1e293b;
+    }
+}
